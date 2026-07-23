@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/adilrahman">
+<a href="https://github.com/Revecoa">
   <img src="https://readme-typing-svg.demolab.com/?lines=Managing+servers;Automating+repetitive+tasks;Tinkering+with+infrastructure;Powered+by+Linux+%26+tea&font=Fira+Code&center=true&width=520&height=45&color=0A84FF&vCenter=true&size=22"/>
 </a>
 
@@ -10,7 +10,7 @@
 
 <br/>
 
-<img align="left" src="https://avatars.githubusercontent.com/u/82669166?s=300" width="252" height="auto" style="border-radius: 10px" />
+<!--<img align="left" src="https://avatars.githubusercontent.com/u/82669166?s=300" width="252" height="auto" style="border-radius: 10px" />-->
 
 ```python
 class Luna:
