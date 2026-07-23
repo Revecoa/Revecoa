@@ -37,9 +37,9 @@ class Luna:
 
 </div>
 
-<table width="100%" style="width:100%; table-layout:fixed;">
+<table>
 <tr>
-<td width="50%" valign="top">
+<td width="9999" valign="top">
 
 **🖥️ Languages**
 
@@ -70,7 +70,7 @@ class Luna:
 ![UFW / Firewall](https://img.shields.io/badge/Security-UFW-FF9900?style=flat-square&logo=shield&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
+<td width="9999" valign="top">
 
 **🌐 Web Development & Frameworks**
 
