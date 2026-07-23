@@ -26,7 +26,7 @@ class Luna:
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=ffffff)](https://discord.com/users/703567685094735952)
 [![Email](https://img.shields.io/badge/Email-ff30e7?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:revecoa@skydinse.net)
-[![Website](https://img.shields.io/badge/Skydinse-fc9210?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://www.skydinse.net)
+[![Skydinse](https://img.shields.io/badge/Skydinse-fc9210?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://www.skydinse.net/credits/revecoa)
 ![Profile Views](https://komarev.com/ghpvc/?username=revecoa&label=Profile%20Views&color=0A84FF&style=for-the-badge)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2C3E50,100:0A84FF&height=3&width=100%25" width="100%"/>
