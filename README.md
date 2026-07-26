@@ -48,8 +48,6 @@ class Luna:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-<br/>
-
 **⚙️ System Administration & DevOps**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -69,14 +67,12 @@ class Luna:
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-<br/>
-
 **🎮 Game Server & Infrastructure Management**
 
 ![Pterodactyl](https://img.shields.io/badge/Pterodactyl-2C3E50?style=flat-square&logo=pterodactyl&logoColor=white)
 ![Pelican](https://img.shields.io/badge/Pelican-0A84FF?style=flat-square&logo=bird&logoColor=white)
 ![SSH](https://img.shields.io/badge/OpenSSH-000000?style=flat-square&logo=openssh&logoColor=white)
-![UFW / Firewall](https://img.shields.io/badge/Security-UFW-FF9900?style=flat-square&logo=shield&logoColor=white)
+![UFW / Firewall](https://img.shields.io/badge/UFW-FF9900?style=flat-square&logo=shield&logoColor=white)
 
 </td>
 </tr>
