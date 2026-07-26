@@ -58,26 +58,10 @@ class Luna:
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Systemd](https://img.shields.io/badge/Systemd-232F3E?style=flat-square&logo=systemd&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-<br/>
-
-**🎮 Game Server & Infrastructure Management**
-
-![Pterodactyl](https://img.shields.io/badge/Pterodactyl-2C3E50?style=flat-square&logo=pterodactyl&logoColor=white)
-![Pelican](https://img.shields.io/badge/Pelican-0A84FF?style=flat-square&logo=bird&logoColor=white)
-![SSH](https://img.shields.io/badge/OpenSSH-000000?style=flat-square&logo=openssh&logoColor=white)
-![UFW / Firewall](https://img.shields.io/badge/Security-UFW-FF9900?style=flat-square&logo=shield&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </td>
 <td width="9999" valign="top">
-
-**🌐 Web Development & Frameworks**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-
-<br/>
 
 **🗄️ Databases & Storage**
 
@@ -87,11 +71,12 @@ class Luna:
 
 <br/>
 
-**🛠️ Tools & Environment**
+**🎮 Game Server & Infrastructure Management**
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Pterodactyl](https://img.shields.io/badge/Pterodactyl-2C3E50?style=flat-square&logo=pterodactyl&logoColor=white)
+![Pelican](https://img.shields.io/badge/Pelican-0A84FF?style=flat-square&logo=bird&logoColor=white)
+![SSH](https://img.shields.io/badge/OpenSSH-000000?style=flat-square&logo=openssh&logoColor=white)
+![UFW / Firewall](https://img.shields.io/badge/Security-UFW-FF9900?style=flat-square&logo=shield&logoColor=white)
 
 </td>
 </tr>
